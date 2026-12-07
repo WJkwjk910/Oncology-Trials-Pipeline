@@ -26,3 +26,4 @@ derby.log
 # Built jars and Spark logs
 docker/apps/spark/*.jar
 docker/apps/spark/logs/
+*.log
