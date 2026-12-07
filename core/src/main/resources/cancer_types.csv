@@ -1,0 +1,45 @@
+keyword,cancer_type
+non-small-cell lung,Lung
+small cell lung,Lung
+lung,Lung
+breast,Breast
+prostat,Prostate
+colorectal,Colorectal
+colonic,Colorectal
+rectal,Colorectal
+pancrea,Pancreatic
+multiple myeloma,Multiple myeloma
+leukemia,Leukemia
+lymphoma,Lymphoma
+hodgkin,Lymphoma
+myelodysplastic,Myelodysplastic syndromes
+hepatocellular,Liver
+liver,Liver
+cholangiocarcinoma,Biliary tract
+biliary,Biliary tract
+gallbladder,Biliary tract
+ovarian,Ovarian
+melanoma,Melanoma
+gastrointestinal stromal,Sarcoma
+stomach,Gastric
+gastric,Gastric
+esophag,Esophageal
+nasopharyngeal,Head and neck
+mouth,Head and neck
+head and neck,Head and neck
+thyroid,Thyroid
+glioblastoma,Brain
+glioma,Brain
+brain,Brain
+neuroblastoma,Neuroblastoma
+neuroendocrine,Neuroendocrine
+mesothelioma,Mesothelioma
+uterine cervical,Cervical
+endometrial,Endometrial
+renal cell,Kidney
+kidney,Kidney
+urinary bladder,Bladder
+transitional cell,Bladder
+basal cell,Skin
+skin,Skin
+sarcoma,Sarcoma
