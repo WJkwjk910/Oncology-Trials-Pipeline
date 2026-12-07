@@ -1,0 +1,28 @@
+# Data: too large for GitHub (download steps go in the README)
+data/
+*.zip
+*.parquet
+
+# Secrets: never commit the Claude API key
+.env
+*.key
+
+# sbt, Scala and VS Code build files
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+.vscode/
+metals.sbt
+
+# Mac and Spark clutter
+.DS_Store
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Built jars and Spark logs
+docker/apps/spark/*.jar
+docker/apps/spark/logs/
