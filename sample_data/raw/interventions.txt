@@ -1,0 +1,21 @@
+id|nct_id|intervention_type|name|description
+437032051|NCT05682924|DIAGNOSTIC_TEST|taking blood for the study of biochemical parameters and the study of microcirculation using the method of laser Doppler flowmetry|In the study, blood will be taken from patients with chronic myelogenous leukemia in the chronic phase to determine biochemical parameters (endothelin-1, homocysteine, VEGF (vascular endothelial growth factor)), as well as a study of microcirculation in these groups of patients using the method of laser Doppler flowmetry, to study the function of the endothelium.
+436407822|NCT00587444|DRUG|Heparin|300u/kg of heparin for CPB ACT performed. If ACT is \< 480 seconds a bolus of 5000u heparin will be given. ACT will be repeated and bolus given until ACT is\>480 seconds
+436407823|NCT00587444|DRUG|HH or high heparin|initial dose of 450u/kg for CPB ACT performed additional bolus given if result is \<600 seconds anytime during CPB
+436407824|NCT00587444|DRUG|heparin concentration HC|"will have anticoagulation during CPB assessed with heparin concentration monitoring and heparin dose response (HDR) to determine the optimal dosage of heparin. This group will evaluate the possible benefit of the HDR to determine heparin dosing and monitoring to achieve maximal suppression of thrombin compared to a fixed dose of heparin as the other two groups. Additional heparin doses will be given to maintain a specific heparin concentration according to the HDR. This is a recognized way of managing heparin dosing and anticoagulation for CPB.~All three groups will have heparin neutralized by protamine. Adequacy of heparin neutralization will be based on a difference between the ACT and heparinase-treated ACT values of less than 10%"
+436407825|NCT01648452|BIOLOGICAL|NT-501 CNTF-releasing implant|20 ng/day released into the eye
+436407826|NCT02820883|BIOLOGICAL|Staphylococcus aureus vaccine (60µg/per protein)|two doses of 60µg/0.6ml per dose
+437032052|NCT02485912|BIOLOGICAL|ChAd3-EBO Z|This is a viral vectored vaccine using a chimpanzee adenovirus as a vector encoding a Zaire strain Ebola glycoprotein
+437032053|NCT02485912|BIOLOGICAL|MVA-EBO Z|This is a viral vectored vaccine using a modified vaccinia Ankara virus as a vector encoding a Zaire strain Ebola virus glycoprotein
+437032054|NCT06110676|BIOLOGICAL|LZM012|Recombinant anti-human IL-17A/F humanized monoclonal antibody injection
+437032055|NCT06110676|BIOLOGICAL|Secukinumab|Cosentyx
+437032056|NCT02674178|PROCEDURE|Invitro fertilization|"All participants underwent long protocol. Daily SC injection of Triptorelin 0.1 mg started at day 21 of the cycle prior to stimulation cycle and continued till the day of hCG injection. Gn stimulation started in a starting dose of 150-300 IU/day depending on patients age and previous gonadotropin response. then the dose was adjusted according to ovarian response monitored by serum E2 and ultrasound evaluation. All patients were followed up by Transvaginal ultrasound scan daily or on alternate days~Triggering by HCG 10000 IU IM when at least 2 follicles reached a mean diameter of 18 mm \[18\]~Ovum pick-up (OPU) was done 34-36 hours after hCG injection Transfer of cleaving embryos was done on day 3 after oocyte retrieval"
+436198134|NCT02412540|BEHAVIORAL|Comprehensive Lifestyle Intervention|Dietary, behavioral and activity interventions designed to reduce weight.
+436407827|NCT02820883|BIOLOGICAL|Staphylococcus aureus vaccine (30µg/per protein)|two doses of 30µg/0.6ml per dose
+436407828|NCT02820883|BIOLOGICAL|Staphylococcus aureus vaccine (15µg/per protein)|two doses of 15µg/0.6ml per dose
+436407829|NCT02737735|DRUG|standard chemotherapy medicine combined with Chinese herbs|
+437032057|NCT04776967|PROCEDURE|Hyperbaric Compression Profile|A total of 4 randomized hyperbaric treatment compression profiles (accepted standards of care) will be alternated over the patients course of treatment on a daily basis daily to the prescribed treatment depth.
+437032058|NCT06316414|BIOLOGICAL|Omalizumab|Administration of Omalizumab at the doses indicated for asthma in the EMA information leaflet.
+437032059|NCT04124172|DEVICE|Real rTMS (Magstim)|See arm description
+437032060|NCT04124172|DEVICE|Sham rTMS|See arm description
+436407830|NCT02737735|DRUG|standard chemotherapy medicine|

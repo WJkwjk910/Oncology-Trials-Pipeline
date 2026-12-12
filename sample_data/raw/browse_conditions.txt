@@ -1,0 +1,21 @@
+id|nct_id|mesh_term|downcase_mesh_term|mesh_type
+1820687819|NCT00025298|Chemically-Induced Disorders|chemically-induced disorders|mesh-ancestor
+1820687820|NCT00025298|Neoplasms by Site|neoplasms by site|mesh-ancestor
+1820687821|NCT00025298|Neoplasms|neoplasms|mesh-ancestor
+1820687822|NCT00025298|Wounds and Injuries|wounds and injuries|mesh-ancestor
+1820687823|NCT00025298|Pharyngeal Neoplasms|pharyngeal neoplasms|mesh-ancestor
+1820687824|NCT00025298|Otorhinolaryngologic Neoplasms|otorhinolaryngologic neoplasms|mesh-ancestor
+1820687825|NCT00025298|Nasopharyngeal Diseases|nasopharyngeal diseases|mesh-ancestor
+1820687826|NCT00025298|Pharyngeal Diseases|pharyngeal diseases|mesh-ancestor
+1820687827|NCT00025298|Stomatognathic Diseases|stomatognathic diseases|mesh-ancestor
+1820687828|NCT00025298|Otorhinolaryngologic Diseases|otorhinolaryngologic diseases|mesh-ancestor
+1820687829|NCT01359241|Glucose Metabolism Disorders|glucose metabolism disorders|mesh-ancestor
+1820687830|NCT01359241|Metabolic Diseases|metabolic diseases|mesh-ancestor
+1820687831|NCT01359241|Nutritional and Metabolic Diseases|nutritional and metabolic diseases|mesh-ancestor
+1820687832|NCT01359241|Endocrine System Diseases|endocrine system diseases|mesh-ancestor
+1820687833|NCT03866538|Gastrointestinal Diseases|gastrointestinal diseases|mesh-ancestor
+1820687834|NCT03866538|Digestive System Diseases|digestive system diseases|mesh-ancestor
+1820687835|NCT03866538|Malabsorption Syndromes|malabsorption syndromes|mesh-ancestor
+1820687836|NCT03866538|Metabolic Diseases|metabolic diseases|mesh-ancestor
+1820687837|NCT03866538|Nutritional and Metabolic Diseases|nutritional and metabolic diseases|mesh-ancestor
+1820687838|NCT05775341|Wound Infection|wound infection|mesh-ancestor

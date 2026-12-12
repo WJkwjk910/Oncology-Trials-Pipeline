@@ -1,0 +1,277 @@
+cancer_type,start_year,trials
+Biliary tract,2016,18
+Biliary tract,2017,27
+Biliary tract,2018,35
+Biliary tract,2019,41
+Biliary tract,2020,41
+Biliary tract,2021,47
+Biliary tract,2022,44
+Biliary tract,2023,42
+Biliary tract,2024,72
+Biliary tract,2025,49
+Bladder,2016,42
+Bladder,2017,66
+Bladder,2018,78
+Bladder,2019,70
+Bladder,2020,59
+Bladder,2021,72
+Bladder,2022,62
+Bladder,2023,69
+Bladder,2024,53
+Bladder,2025,75
+Brain,2016,143
+Brain,2017,146
+Brain,2018,155
+Brain,2019,131
+Brain,2020,158
+Brain,2021,151
+Brain,2022,170
+Brain,2023,156
+Brain,2024,162
+Brain,2025,178
+Breast,2016,458
+Breast,2017,461
+Breast,2018,438
+Breast,2019,491
+Breast,2020,478
+Breast,2021,537
+Breast,2022,544
+Breast,2023,557
+Breast,2024,582
+Breast,2025,586
+Cervical,2016,41
+Cervical,2017,47
+Cervical,2018,65
+Cervical,2019,56
+Cervical,2020,67
+Cervical,2021,81
+Cervical,2022,71
+Cervical,2023,74
+Cervical,2024,82
+Cervical,2025,84
+Colorectal,2016,234
+Colorectal,2017,243
+Colorectal,2018,278
+Colorectal,2019,271
+Colorectal,2020,288
+Colorectal,2021,293
+Colorectal,2022,323
+Colorectal,2023,357
+Colorectal,2024,354
+Colorectal,2025,376
+Endometrial,2016,19
+Endometrial,2017,24
+Endometrial,2018,21
+Endometrial,2019,31
+Endometrial,2020,25
+Endometrial,2021,36
+Endometrial,2022,27
+Endometrial,2023,38
+Endometrial,2024,44
+Endometrial,2025,36
+Esophageal,2016,65
+Esophageal,2017,58
+Esophageal,2018,50
+Esophageal,2019,64
+Esophageal,2020,65
+Esophageal,2021,58
+Esophageal,2022,76
+Esophageal,2023,75
+Esophageal,2024,102
+Esophageal,2025,76
+Gastric,2016,65
+Gastric,2017,86
+Gastric,2018,73
+Gastric,2019,75
+Gastric,2020,97
+Gastric,2021,100
+Gastric,2022,96
+Gastric,2023,91
+Gastric,2024,117
+Gastric,2025,96
+Head and neck,2016,121
+Head and neck,2017,139
+Head and neck,2018,171
+Head and neck,2019,164
+Head and neck,2020,178
+Head and neck,2021,204
+Head and neck,2022,185
+Head and neck,2023,199
+Head and neck,2024,201
+Head and neck,2025,206
+Kidney,2016,55
+Kidney,2017,55
+Kidney,2018,47
+Kidney,2019,37
+Kidney,2020,63
+Kidney,2021,43
+Kidney,2022,39
+Kidney,2023,62
+Kidney,2024,54
+Kidney,2025,67
+Leukemia,2016,279
+Leukemia,2017,259
+Leukemia,2018,275
+Leukemia,2019,309
+Leukemia,2020,284
+Leukemia,2021,320
+Leukemia,2022,300
+Leukemia,2023,285
+Leukemia,2024,325
+Leukemia,2025,320
+Liver,2016,112
+Liver,2017,118
+Liver,2018,120
+Liver,2019,160
+Liver,2020,139
+Liver,2021,159
+Liver,2022,157
+Liver,2023,166
+Liver,2024,156
+Liver,2025,169
+Lung,2016,382
+Lung,2017,392
+Lung,2018,452
+Lung,2019,411
+Lung,2020,451
+Lung,2021,555
+Lung,2022,515
+Lung,2023,514
+Lung,2024,598
+Lung,2025,560
+Lymphoma,2016,204
+Lymphoma,2017,229
+Lymphoma,2018,234
+Lymphoma,2019,205
+Lymphoma,2020,211
+Lymphoma,2021,265
+Lymphoma,2022,280
+Lymphoma,2023,266
+Lymphoma,2024,286
+Lymphoma,2025,270
+Melanoma,2016,88
+Melanoma,2017,86
+Melanoma,2018,94
+Melanoma,2019,84
+Melanoma,2020,87
+Melanoma,2021,98
+Melanoma,2022,96
+Melanoma,2023,75
+Melanoma,2024,61
+Melanoma,2025,73
+Mesothelioma,2016,18
+Mesothelioma,2017,15
+Mesothelioma,2018,13
+Mesothelioma,2019,12
+Mesothelioma,2020,6
+Mesothelioma,2021,12
+Mesothelioma,2022,8
+Mesothelioma,2023,10
+Mesothelioma,2024,17
+Mesothelioma,2025,7
+Multiple myeloma,2016,109
+Multiple myeloma,2017,125
+Multiple myeloma,2018,125
+Multiple myeloma,2019,144
+Multiple myeloma,2020,110
+Multiple myeloma,2021,161
+Multiple myeloma,2022,151
+Multiple myeloma,2023,147
+Multiple myeloma,2024,140
+Multiple myeloma,2025,134
+Myelodysplastic syndromes,2018,1
+Myelodysplastic syndromes,2020,1
+Myelodysplastic syndromes,2021,2
+Myelodysplastic syndromes,2022,1
+Myelodysplastic syndromes,2024,1
+Myelodysplastic syndromes,2025,3
+Neuroblastoma,2016,15
+Neuroblastoma,2017,12
+Neuroblastoma,2018,11
+Neuroblastoma,2019,10
+Neuroblastoma,2020,9
+Neuroblastoma,2021,12
+Neuroblastoma,2022,8
+Neuroblastoma,2023,12
+Neuroblastoma,2024,19
+Neuroblastoma,2025,14
+Neuroendocrine,2016,16
+Neuroendocrine,2017,39
+Neuroendocrine,2018,16
+Neuroendocrine,2019,17
+Neuroendocrine,2020,21
+Neuroendocrine,2021,27
+Neuroendocrine,2022,17
+Neuroendocrine,2023,11
+Neuroendocrine,2024,11
+Neuroendocrine,2025,19
+Other,2016,395
+Other,2017,362
+Other,2018,389
+Other,2019,436
+Other,2020,452
+Other,2021,593
+Other,2022,525
+Other,2023,571
+Other,2024,528
+Other,2025,551
+Ovarian,2016,78
+Ovarian,2017,77
+Ovarian,2018,95
+Ovarian,2019,78
+Ovarian,2020,71
+Ovarian,2021,106
+Ovarian,2022,98
+Ovarian,2023,87
+Ovarian,2024,94
+Ovarian,2025,91
+Pancreatic,2016,122
+Pancreatic,2017,108
+Pancreatic,2018,98
+Pancreatic,2019,111
+Pancreatic,2020,112
+Pancreatic,2021,116
+Pancreatic,2022,121
+Pancreatic,2023,120
+Pancreatic,2024,134
+Pancreatic,2025,116
+Prostate,2016,197
+Prostate,2017,195
+Prostate,2018,219
+Prostate,2019,214
+Prostate,2020,197
+Prostate,2021,228
+Prostate,2022,186
+Prostate,2023,230
+Prostate,2024,247
+Prostate,2025,240
+Sarcoma,2016,51
+Sarcoma,2017,72
+Sarcoma,2018,70
+Sarcoma,2019,70
+Sarcoma,2020,82
+Sarcoma,2021,86
+Sarcoma,2022,66
+Sarcoma,2023,76
+Sarcoma,2024,80
+Sarcoma,2025,62
+Skin,2016,11
+Skin,2017,22
+Skin,2018,26
+Skin,2019,15
+Skin,2020,33
+Skin,2021,21
+Skin,2022,23
+Skin,2023,24
+Skin,2024,25
+Skin,2025,26
+Thyroid,2016,25
+Thyroid,2017,21
+Thyroid,2018,35
+Thyroid,2019,16
+Thyroid,2020,35
+Thyroid,2021,23
+Thyroid,2022,32
+Thyroid,2023,22
+Thyroid,2024,21
+Thyroid,2025,35

@@ -1,0 +1,21 @@
+id|nct_id|status|name|city|state|zip|country|latitude|longitude
+1561680637|NCT04274725||Epsom General Hospital|London|||United Kingdom|51.508530|-0.125740
+1561680638|NCT04274725||Royal Marsden NHS Foundation Trust|London|||United Kingdom|51.508530|-0.125740
+1561680639|NCT06781996|RECRUITING|Gustave Roussy|Villejuif|||France|48.793900|2.359920
+1561680640|NCT06964269|RECRUITING|Toyos Clinic|Nashville|Tennessee|37215|United States|36.165890|-86.784440
+1561680641|NCT06048978||INQUIS Clinical Research Ltd.|Toronto|Ontario|M5C 2N8|Canada|43.653330|-79.383890
+1561680642|NCT04756856||Fondazione IRCCS Policlinico San Matteo|Pavia||27100|Italy|45.192050|9.159170
+1561680643|NCT06953362||UCSF|San Francisco|California|94143|United States|37.774930|-122.419420
+1561680644|NCT04756076|RECRUITING|University of Louisville Health|Louisville|Kentucky|40202|United States|38.254240|-85.759410
+1561680645|NCT06744777||Lady Reading Hospital|Peshawar|Khyber Pakhtunkhwa|09152|Pakistan|34.008000|71.578490
+1561680646|NCT06744777||Gandhara Medical Hospital|Peshawar|Khyber Pakhtunkhwa||Pakistan|34.008000|71.578490
+1561680647|NCT06744777||Medical Complex Swabi|Swābi|Khyber Pakhtunkhwa||Pakistan||
+1561680648|NCT06744777||Kohat Institute of Medical Science|Kohat|KPK||Pakistan|33.581960|71.449290
+1561680649|NCT07208253||Etlik City Hospital (Etlik Şehir Hastanesi)|Ankara|Ankara|06010|Turkey (Türkiye)|39.919870|32.854270
+1561680650|NCT03990545||Hospital of the University of Pennsylvania|Philadelphia|Pennsylvania|19104|United States|39.952380|-75.163620
+1561680651|NCT02267993||Institute of Hematology & Blood Diseases Hospital|Tianjin|Tianjin Municipality|300020|China|39.142220|117.176670
+1561680652|NCT06952166||Hong Kong Polytechnic University, Department of Rehabilitation Sciences|Kowloon|||Hong Kong|22.316670|114.183330
+1561680653|NCT01837693||Unità Locale Socio-Sanitaria 17 Este Monselice|Este|||Italy|45.223380|11.663790
+1561680654|NCT01837693||Istituto per lo Studio e la Prevenzione Oncologica|Florence|||Italy|43.779250|11.246260
+1561680655|NCT01837693||Azienda Sanitaria Locale 2- Regione Umbria|Perugia|||Italy|43.112200|12.388780
+1561680656|NCT01837693||Azienda Sanitaria della Provincia Autonoma di Trento|Trento|||Italy|46.067870|11.121080

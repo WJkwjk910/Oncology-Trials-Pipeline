@@ -1,0 +1,80 @@
+phase,reason,trials
+Early Phase 1,Low accrual,93
+Early Phase 1,Other,64
+Early Phase 1,Funding,40
+Early Phase 1,Investigator or site,28
+Early Phase 1,Sponsor or business decision,23
+Early Phase 1,Not given,15
+Early Phase 1,Drug supply,4
+Early Phase 1,COVID-19,4
+Early Phase 1,Safety or toxicity,3
+Early Phase 1,Efficacy or futility,3
+Not applicable,Low accrual,772
+Not applicable,Other,482
+Not applicable,Funding,170
+Not applicable,Investigator or site,166
+Not applicable,Not given,143
+Not applicable,Sponsor or business decision,78
+Not applicable,COVID-19,76
+Not applicable,Efficacy or futility,28
+Not applicable,Safety or toxicity,14
+Not applicable,Drug supply,7
+Phase 1,Low accrual,693
+Phase 1,Sponsor or business decision,628
+Phase 1,Other,499
+Phase 1,Not given,314
+Phase 1,Funding,151
+Phase 1,Investigator or site,95
+Phase 1,Safety or toxicity,81
+Phase 1,Efficacy or futility,57
+Phase 1,Drug supply,35
+Phase 1,COVID-19,9
+Phase 1/2,Low accrual,381
+Phase 1/2,Sponsor or business decision,327
+Phase 1/2,Other,327
+Phase 1/2,Not given,167
+Phase 1/2,Funding,111
+Phase 1/2,Efficacy or futility,64
+Phase 1/2,Investigator or site,55
+Phase 1/2,Safety or toxicity,42
+Phase 1/2,Drug supply,16
+Phase 1/2,COVID-19,5
+Phase 2,Low accrual,1848
+Phase 2,Other,879
+Phase 2,Not given,482
+Phase 2,Sponsor or business decision,405
+Phase 2,Funding,269
+Phase 2,Efficacy or futility,213
+Phase 2,Investigator or site,177
+Phase 2,Safety or toxicity,102
+Phase 2,Drug supply,53
+Phase 2,COVID-19,27
+Phase 2/3,Low accrual,46
+Phase 2/3,Sponsor or business decision,30
+Phase 2/3,Other,30
+Phase 2/3,Not given,26
+Phase 2/3,Efficacy or futility,8
+Phase 2/3,Funding,6
+Phase 2/3,Investigator or site,3
+Phase 2/3,COVID-19,1
+Phase 2/3,Drug supply,1
+Phase 2/3,Safety or toxicity,1
+Phase 3,Low accrual,326
+Phase 3,Other,214
+Phase 3,Sponsor or business decision,144
+Phase 3,Not given,137
+Phase 3,Efficacy or futility,61
+Phase 3,Funding,26
+Phase 3,Investigator or site,14
+Phase 3,Safety or toxicity,12
+Phase 3,COVID-19,10
+Phase 3,Drug supply,3
+Phase 4,Low accrual,80
+Phase 4,Other,44
+Phase 4,Not given,29
+Phase 4,Investigator or site,12
+Phase 4,Sponsor or business decision,10
+Phase 4,Funding,10
+Phase 4,Efficacy or futility,4
+Phase 4,COVID-19,2
+Phase 4,Drug supply,1

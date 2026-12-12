@@ -1,0 +1,21 @@
+id|nct_id|name|downcase_name
+457105780|NCT05049161|Multiple Sclerosis|multiple sclerosis
+457105781|NCT00571259|Bacteremia|bacteremia
+457105782|NCT02707614|Perioperative, Enhanced Recovery|perioperative, enhanced recovery
+457105783|NCT04983628|Prostate Cancer Metastatic|prostate cancer metastatic
+457105784|NCT04983628|Prostate Cancer Recurrent|prostate cancer recurrent
+457105785|NCT04983628|Germline BRCA1 Gene Mutation|germline brca1 gene mutation
+457105786|NCT04983628|Germline BRCA2 Gene Mutation|germline brca2 gene mutation
+457105787|NCT04983628|Mutation|mutation
+457105788|NCT04846829|Major Depressive Disorder|major depressive disorder
+457105789|NCT05851989|Aneurysmal Subarachnoid Hemorrhage|aneurysmal subarachnoid hemorrhage
+457105790|NCT05851989|Endovascular Procedures|endovascular procedures
+457105791|NCT05851989|Craniotomy|craniotomy
+457105792|NCT05851989|Patient Outcome Assessment|patient outcome assessment
+457105793|NCT05851989|Treatment Outcome|treatment outcome
+457105794|NCT06188494|Breast Cancer|breast cancer
+457105795|NCT06351540|Cannabis Use|cannabis use
+457105796|NCT06351540|Impaired Driving|impaired driving
+457105797|NCT06351540|Cognitive Impairment|cognitive impairment
+457105798|NCT05027945|Immunodeficiency|immunodeficiency
+457105799|NCT05027945|Hematopoietic Stem Cell Transplantation|hematopoietic stem cell transplantation
