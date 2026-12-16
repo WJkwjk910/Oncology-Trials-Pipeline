@@ -40,12 +40,12 @@ lazy val commonSettings = Seq(
 // Pure Scala logic (parsing, filtering, checking), tested without Spark
 lazy val core = project.in(file("core")).settings(commonSettings)
 
-// Spark jobs: BronzeJob, SilverJob, GoldJob, IndexJob, DraftJob
+// Spark jobs: BronzeJob, SilverJob, GoldJob
 lazy val spark = project.in(file("spark")).settings(commonSettings).dependsOn(core)
 
 lazy val root = (project in file("."))
   .aggregate(core, spark)
-  .settings(commonSettings, name := "oncology-protocol-assistant")
+  .settings(commonSettings, name := "oncology-trials-pipeline")
 
 Test / parallelExecution := false
 Test / logBuffered := true
