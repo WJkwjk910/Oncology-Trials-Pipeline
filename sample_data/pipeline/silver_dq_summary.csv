@@ -1,0 +1,5 @@
+"table","check","severity","failedCount","totalRows","status"
+"oncology_trials","empty_table","critical",0,80652,"pass"
+"oncology_trials","duplicate_nct_id","critical",0,80652,"pass"
+"criteria_lines","trials_without_lines","warning",4,80652,"warning"
+"primary_endpoints","empty_table","warning",0,136541,"pass"

@@ -1,0 +1,11 @@
+"step","rows"
+"trials filed under MeSH Neoplasms",107533
+"dropped: no cancer term (cysts, benign, paraneoplastic)",5157
+"cancer trials",102376
+"interventional cancer trials",80659
+"with eligibility criteria (oncology_trials)",80652
+"dropped: no criteria",7
+"criteria lines",1859731
+"criteria lines without a section header",228312
+"primary endpoints",136541
+"trials with cancer type Other",8867
