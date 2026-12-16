@@ -27,3 +27,7 @@ derby.log
 docker/apps/spark/*.jar
 docker/apps/spark/logs/
 *.log
+
+# Python virtual environment
+.venv/
+__pycache__/
