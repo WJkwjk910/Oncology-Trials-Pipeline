@@ -114,5 +114,5 @@ python3 visualization/make_charts.py   # needs pandas and matplotlib
 
 ---
 
-Built by Won Jun Kang as the final project for CSCI E-88C (Harvard Extension School, Fall 2026).
+Built by Won Jun Kang.
 Data: ClinicalTrials.gov via AACT, Clinical Trials Transformation Initiative.
