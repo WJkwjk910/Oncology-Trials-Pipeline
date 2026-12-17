@@ -444,7 +444,6 @@ def how_it_works():
             "- Keyword rules leave 21% of stop reasons as Other; a language model could classify these better.\n"
             "- The cancer keyword \"neoplas\" also matches paraneoplastic conditions, a known gap.\n"
             "- Results come from one snapshot (Dec 7, 2026).")
-    st.caption("Built by Won Jun Kang as the final project for CSCI E-88C, Harvard Extension School, Fall 2026.")
 
 
 {"Overview": overview, "Trial browser": browser, "How it works": how_it_works}[page]()
