@@ -2,6 +2,8 @@
 data/
 *.zip
 *.parquet
+# except the small trial table the dashboard reads
+!sample_data/trials/*.parquet
 
 # Secrets: never commit the Claude API key
 .env
@@ -31,3 +33,6 @@ docker/apps/spark/logs/
 # Python virtual environment
 .venv/
 __pycache__/
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml

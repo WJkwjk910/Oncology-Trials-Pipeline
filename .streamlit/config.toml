@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#185FA5"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#EEF3F8"
+textColor = "#1B2430"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+baseRadius = "8px"
+borderColor = "#DCE3EB"
+showSidebarBorder = false
+linkColor = "#185FA5"
+
+[theme.sidebar]
+backgroundColor = "#0C447C"
+secondaryBackgroundColor = "#185FA5"
+textColor = "#F2F7FD"
+borderColor = "#2E6DAD"
+primaryColor = "#85B7EB"
+
+[client]
+toolbarMode = "minimal"

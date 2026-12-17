@@ -4,7 +4,7 @@ A Scala and Apache Spark pipeline that turns the full ClinicalTrials.gov registr
 analysis-ready data on **80,652 interventional cancer trials**, and uses it to answer the questions a trial
 planner asks before designing a new study.
 
-**[Explore the live dashboard](https://oncology-trials-pipeline.streamlit.app)**: filter by cancer type and phase to see trial trends, stop rates and reasons, and typical trial sizes.
+**[Explore the live dashboard](https://oncology-trials-pipeline.streamlit.app)**: explore the findings, browse and filter all 80,652 trials with links to ClinicalTrials.gov, and see how the pipeline works step by step.
 
 ![Why cancer trials stop early](visualization/charts/3_stop_reasons.png)
 

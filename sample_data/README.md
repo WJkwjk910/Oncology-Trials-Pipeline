@@ -6,3 +6,5 @@
   `visualization/make_charts.py`.
 - `pipeline/`: the data quality results from Bronze and Silver, and the Silver row counts at each filtering step.
   The dashboard's "How it works" tab reads these.
+- `trials/`: one row per Silver cancer trial (80,652), with stop reasons categorized. The dashboard's
+  "Trial browser" tab reads this file.
